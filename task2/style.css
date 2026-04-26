@@ -1,0 +1,105 @@
+:root {
+    /* Custom Neon Palette & Dark Mode */
+    --bg-main: #0f172a;
+    --text-main: #f8fafc;
+    --glass-bg: rgba(30, 41, 59, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    
+    --primary: #134E8E;   /* Deep Blue */
+    --accent: #FF4400;    /* Bright Orange */
+    --warning: #FFB33F;   /* Yellow */
+    --danger: #C00707;    /* Red */
+    --success: #28a745;   /* Green */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+#booking-container {
+    width: 100%;
+    max-width: 600px;
+    background: var(--glass-bg);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: var(--warning);
+    letter-spacing: 1px;
+}
+
+.stats-panel {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-around;
+    font-weight: bold;
+    margin-bottom: 20px;
+    border: 1px solid var(--glass-border);
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.filter-btn {
+    flex: 1;
+    padding: 10px;
+    background: transparent;
+    border: 1px solid var(--primary);
+    color: var(--text-main);
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.filter-btn.active, .filter-btn:hover {
+    background: var(--primary);
+    box-shadow: 0 0 10px rgba(19, 78, 142, 0.5);
+}
+
+#slotsList {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.slot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--glass-border);
+    transition: opacity 0.2s ease-in-out, transform 0.2s ease;
+}
+
+.slot:hover {
+    transform: translateY(-2px);
+}
+
+.time {
+    font-size: 1.1rem;

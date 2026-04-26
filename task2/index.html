@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Appointment Booking System</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="jq-3-7-1.js"></script>
+    <script src="script.js"></script>
+</head>
+<body>
+    <div id="booking-container">
+        <h2>Appointment Booking</h2>
+        
+        <div class="stats-panel">
+            <span>Booked: <span id="bookedCount">0</span></span> | 
+            <span>Remaining: <span id="remainingCount">8</span></span>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All Slots</button>
+            <button class="filter-btn" data-filter="available">Available</button>
+            <button class="filter-btn" data-filter="booked">Booked</button>
+        </div>
+
+        <div id="slotsList">
+            <div class="slot available" data-time="09:00 AM">
+                <span class="time">09:00 AM</span>
+                <span class="status-label">Available</span>
+                <button class="book-btn">Book Now</button>
+            </div>
+            <div class="slot available" data-time="10:00 AM">
+                <span class="time">10:00 AM</span>
+                <span class="status-label">Available</span>
+                <button class="book-btn">Book Now</button>
+            </div>
+            <div class="slot available" data-time="11:00 AM">
+                <span class="time">11:00 AM</span>
+                <span class="status-label">Available</span>
+                <button class="book-btn">Book Now</button>
+            </div>
+            <div class="slot available" data-time="12:00 PM">
+                <span class="time">12:00 PM</span>
+                <span class="status-label">Available</span>
+                <button class="book-btn">Book Now</button>
+            </div>
+            <div class="slot available" data-time="01:00 PM">
+                <span class="time">01:00 PM</span>
+                <span class="status-label">Available</span>
+                <button class="book-btn">Book Now</button>
+            </div>
+            <div class="slot available" data-time="02:00 PM">
+                <span class="time">02:00 PM</span>
+                <span class="status-label">Available</span>
+                <button class="book-btn">Book Now</button>
+            </div>
+            <div class="slot available" data-time="03:00 PM">
+                <span class="time">03:00 PM</span>
+                <span class="status-label">Available</span>
+                <button class="book-btn">Book Now</button>
+            </div>
+            <div class="slot available" data-time="04:00 PM">
+                <span class="time">04:00 PM</span>
+                <span class="status-label">Available</span>
+                <button class="book-btn">Book Now</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

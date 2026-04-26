@@ -1,0 +1,153 @@
+:root {
+    /* Light Mode */
+    --bg-main: #e0e5ec;
+    --text-main: #2d3436;
+    --glass-bg: rgba(255, 255, 255, 0.4);
+    --glass-border: rgba(255, 255, 255, 0.6);
+    --primary: #134E8E; /* Deep Blue */
+    --accent: #FF4400;  /* Bright Orange */
+    --warning: #FFB33F; /* Yellow */
+    --danger: #C00707;  /* Red */
+    --success: #28a745;
+}
+
+[data-theme="dark"] {
+    /* Dark Mode (Night Owl) */
+    --bg-main: #0f172a;
+    --text-main: #f8fafc;
+    --glass-bg: rgba(30, 41, 59, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.glass-panel {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+#app-wrapper {
+    width: 100%;
+    max-width: 550px;
+    padding: 30px;
+}
+
+.app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.stats-box {
+    padding: 15px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-around;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.flex-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 12px 15px;
+    background: transparent;
+    border: 1px solid var(--glass-border);
+    color: var(--text-main);
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input[type="text"]:focus {
+    border-color: var(--accent);
+}
+
+.full-width {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.2s ease;
+    color: #fff;
+}
+
+.primary-btn { background-color: var(--primary); }
+.primary-btn:hover { background-color: #0d3866; }
+
+.filter-btn { background-color: transparent; border: 1px solid var(--primary); color: var(--text-main); }
+.filter-btn.active, .filter-btn:hover { background-color: var(--primary); color: #fff; }
+
+.icon-btn { background: transparent; font-size: 1.5rem; padding: 0; box-shadow: none; border: none; }
+
+ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+li {
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: transform 0.2s;
+    cursor: grab;
+}
+
+li.dragging {
+    opacity: 0.5;
+}
+
+.task-text {
+    flex: 1;
+    margin-right: 15px;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+li.completed .task-text {
+    text-decoration: line-through;
+    color: #777;
+}
+
+.action-btns button {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+    margin-left: 5px;
+}
+
+.complete-btn { background-color: var(--success); }
+.edit-btn { background-color: var(--warning); color: #2d3436; }
+.delete-btn { background-color: var(--danger); }

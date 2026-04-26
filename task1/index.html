@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Management Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div id="app-wrapper" class="glass-panel">
+        <header class="app-header">
+            <h2>Task Manager</h2>
+            <button id="themeToggle" class="icon-btn">☀️</button>
+        </header>
+        
+        <div class="stats-box glass-panel">
+            <span>Total: <span id="totalTasks">0</span></span> | 
+            <span>Active: <span id="activeTasks">0</span></span> | 
+            <span>Completed: <span id="completedTasks">0</span></span>
+        </div>
+
+        <div class="controls flex-group">
+            <input type="text" id="taskInput" placeholder="Enter a new task..." />
+            <button id="addBtn" class="primary-btn">Add Task</button>
+        </div>
+
+        <div class="controls">
+            <input type="text" id="searchInput" placeholder="Search tasks..." class="full-width" />
+        </div>
+
+        <div class="filters flex-group">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="active">Active</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+
+        <ul id="taskList"></ul>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
